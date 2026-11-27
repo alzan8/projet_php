@@ -12,7 +12,7 @@
         </header>
         <main>
             <h1>Connexion</h1>
-            <form action="connexion.php" method="post">
+            <form action="connexion-bdd.php" method="post">
                 <label for="username">Nom d'utilisateur :</label>
                 <input type="text" id="username" name="username" required>
 
