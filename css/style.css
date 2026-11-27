@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    color: #222;
+    background: #f5f6f8;
+}
+
+header {
+    background: #2d3e50;
+    padding: 0.8rem 1.5rem;
+}
+
+nav a,
+nav .utilisateur {
+    color: #fff;
+    margin-right: 1.2rem;
+    text-decoration: none;
+}
+
+nav .utilisateur {
+    opacity: 0.8;
+}
+
+main {
+    max-width: 960px;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background: #fff;
+    border-radius: 6px;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    font-size: 0.85rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+.filtres label {
+    display: inline-block;
+    margin-right: 0.8rem;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+    padding: 0.3rem 0.5rem;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 4rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+th,
+td {
+    padding: 0.5rem;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    vertical-align: top;
+}
+
+.actions form {
+    display: inline;
+}
+
+.message {
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+}
+
+.message.succes {
+    background: #e5f4e4;
+}
+
+.message.erreur {
+    background: #fbebeb;
+}
+
+.chiffres {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 1rem;
+}
+
+.chiffres li {
+    padding: 0.8rem 1rem;
+    background: #f0efec;
+    border-radius: 4px;
+}
