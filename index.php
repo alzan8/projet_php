@@ -9,12 +9,15 @@
     </head>
     <body>
         <header>
-            <h1>ToDo List</h1>
+            <?php include 'include/menu.php'; ?>
         </header>
         <main>
-            <p>Ceci est le contenu principal de la page.</p>
+            <h1>ToDo List</h1>
+            <p>Organisez vos tâches en listes, suivez leur avancement et ne ratez plus une échéance.</p>
+            <p><a href="inscription.php" class="btn">Créer un compte</a> ou <a href="connexion.php" class="btn">Se connecter</a></p>
+
         </main>
         <footer>
-            <p>&copy; 2024 Mon Site Web</p>
+            <p>&copy; ToDo List – projet PHP, BTS SIO SLAM</p>
         </footer>
 </html>
