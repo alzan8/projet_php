@@ -1,6 +1,6 @@
-
-<!Doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="fr">  
+    
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +9,7 @@
     </head>
     <body>
         <header>
-            <?php include 'include/menu.php'; ?>
+            <?php include '../include/menu_co.php'; ?>
         </header>
         <main>
             <h1>ToDo List</h1>
@@ -18,6 +18,6 @@
 
         </main>
         <footer>
-            <p>&copy; ToDo List – projet PHP, BTS SIO SLAM</p>
+            <?php include_once '../include/footer.php'; ?>
         </footer>
-</html>
+    </body>

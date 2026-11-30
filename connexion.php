@@ -8,7 +8,7 @@
     </head>
     <body>
         <header>
-            <?php include 'include/menu.php'; ?>
+            <?php include 'include/menu_deco.php'; ?>
         </header>
         <main>
             <h1>Connexion</h1>
@@ -23,5 +23,5 @@
             </form>
         </main>
         <footer>
-            <p>&copy; 2024 Mon Site Web</p>
+            <?php include 'include/footer.php'; ?>
         </footer>

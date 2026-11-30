@@ -8,7 +8,7 @@
     </head>
     <body>
         <header>
-            <?php include 'include/menu.php'; ?>
+            <?php include 'include/menu_deco.php'; ?>
         </header>
         <main>
             <h1>Inscription</h1>
@@ -23,7 +23,7 @@
             </form>
         </main>
         <footer>
-            <p>&copy; ToDo List – projet PHP, BTS SIO SLAM</p>
+            <?php require 'include/footer.php'; ?>
         </footer>
     </body>
 </html>
